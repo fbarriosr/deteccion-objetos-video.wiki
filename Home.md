@@ -2,10 +2,10 @@
 
 El proyecto detección de plantas achicorias mediante video usa una arquitectura de red neuronal CNN Darknet 53
 ### Arquitectura red CNN Darknet 53
-![](https://www.researchgate.net/publication/335865923/figure/fig1/AS:804106595758082@1568725360777/Structure-detail-of-YOLOv3It-uses-Darknet-53-as-the-backbone-network-and-uses-three.jpg)
+![](https://datascients.s3.amazonaws.com/deep/img/darknet53.png)
 
 ### Detalle de las capas en la red CNN Darknet 53
-![](https://miro.medium.com/max/490/1*tF1fK8-D5PVDb4khxvIH_g.png)
+![](https://datascients.s3.amazonaws.com/deep/img/darknet53_detalle.png)
 
 
 Esta arquitectura fue compilada en un super computador con tarjetas gráficas (GPU). Es una red compleja que detecta sombras, texturas, bordes etc etc. Para nuestro trabajo necesitamos eliminar las 3 ultimas capas y entrenar desde ese checkpoint en adelante. 
@@ -25,7 +25,14 @@ Lo ideal es tener porcentajes cercanos de imágenes para cada objeto a clasifica
 * **Imagenes**:
 Se debe evitar imágenes incompletas en los bordes, es decir 1/4 de achicoria o imágenes cortadas. Se recomienda imágenes completas variadas. 
  
+# Resultados
 
+Se entreno la red con 300 imágenes aproximadamente y se clasifica 1 sola clase (Achicoria). Los resultados aparecen en las 2 siguientes imágenes y en un video.
+![](https://datascients.s3.amazonaws.com/deep/img/img_a.png)
 
+![](https://datascients.s3.amazonaws.com/deep/img/img_b.png)
 
-
+[Video](https://datascients.s3.amazonaws.com/deep/data/output-mah01277_GcfNiHKR.mp4)
+### Comentarios:
+* La red detecta las achicoria sin problemas, es probable que al cambiar de vista superior a una vista lateral la red le cueste identificar la planta. Por ende es necesario agregar esas imágenes en la etapa de entrenamiento.
+* Se cumple el objetivo en esta etapa del proyecto. Se recomienda plantearse como objetivo la identificación de malezas y sus tipos, como de otro objeto de interés en la parcela (por ejemplo una pala o rastrillo)
