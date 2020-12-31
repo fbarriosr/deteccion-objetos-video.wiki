@@ -2,6 +2,8 @@
 
 El proyecto detección de plantas achicorias mediante video usa una arquitectura de red neuronal CNN Darknet 53
 
+
+![](https://www.researchgate.net/publication/335865923/figure/fig1/AS:804106595758082@1568725360777/Structure-detail-of-YOLOv3It-uses-Darknet-53-as-the-backbone-network-and-uses-three.jpg)
 ![](https://miro.medium.com/max/490/1*tF1fK8-D5PVDb4khxvIH_g.png)
 Arquitectura red CNN Darknet 53
 
